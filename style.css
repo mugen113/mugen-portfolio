@@ -112,19 +112,33 @@ section p {
 
 .work {
 
-  background: #e5ded1;
+  background: transparent;
 
-  min-height: 180px;
+  min-height: 0;
 
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
+  display: block;
 
   font-size: 12px;
 
   letter-spacing: 2px;
+
+}
+
+.work img {
+
+  display: block;
+
+  width: 100%;
+
+  aspect-ratio: 4 / 3;
+
+  object-fit: contain;
+
+}
+
+.work p {
+
+  margin: 12px 0 0;
 
 }
 
